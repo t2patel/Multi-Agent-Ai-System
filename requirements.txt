@@ -1,0 +1,30 @@
+# LLM aur LangChain
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+openai
+langchain-groq
+
+# API keys ko .env file se load karne ke liye
+python-dotenv
+
+# RAG: vector database aur PDF/web loading
+langchain-chroma
+chromadb
+pypdf
+beautifulsoup4
+requests
+
+# Token counting
+tiktoken
+
+# API server
+fastapi
+uvicorn[standard]
+
+# Simple web UI
+streamlit
+
+tavily-python
+groq
